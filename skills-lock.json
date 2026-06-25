@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "micro-interactions": {
+      "source": "solinkz/micro-interactions-skill",
+      "sourceType": "github",
+      "skillPath": "skills/micro-interactions/SKILL.md",
+      "computedHash": "0e7a87532cd1f287d2d8d3f92a8fa0803e6af637b64ae68f0f7a3b9cc6cde37c"
+    }
+  }
+}

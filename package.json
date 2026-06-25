@@ -1,0 +1,16 @@
+{
+  "name": "nongbao-farmer-app",
+  "version": "1.0.0",
+  "description": "农宝助农系统 - 农民客户端",
+  "main": "main.js",
+  "scripts": {
+    "dev:h5": "uni -p h5",
+    "build:h5": "uni build -p h5",
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "build:mp-weixin": "uni build -p mp-weixin"
+  },
+  "dependencies": {
+    "pinia": "^2.1.7"
+  },
+  "devDependencies": {}
+}

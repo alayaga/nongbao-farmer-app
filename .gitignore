@@ -1,0 +1,27 @@
+# Dependencies & build
+node_modules/
+unpackage/dist/
+unpackage/release/
+unpackage/cache/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE & tools
+.idea/
+.vscode/
+.hbuilderx/
+.DS_Store
+Thumbs.db
+
+# Cursor / local dev artifacts
+.agents/
+MOTION.md
+
+# Scripts (local tooling only)
+scripts/
